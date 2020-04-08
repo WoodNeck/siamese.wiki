@@ -6,4 +6,3 @@
 - [📚기록](https://github.com/WoodNeck/siamese/wiki/%F0%9F%93%9A%EA%B8%B0%EB%A1%9D)
 - [🎧음악](https://github.com/WoodNeck/siamese/wiki/%F0%9F%8E%A7%EC%9D%8C%EC%95%85)
 - [💸스팀](https://github.com/WoodNeck/siamese/wiki/%F0%9F%92%B8%EC%8A%A4%ED%8C%80)
-- [🔞후방주의](https://github.com/WoodNeck/siamese/wiki/%F0%9F%94%9E%ED%9B%84%EB%B0%A9%EC%A3%BC%EC%9D%98)
